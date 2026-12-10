@@ -130,13 +130,13 @@ const profileKey = bestProfile.name.toLowerCase().replace("the ", "");
         category: "You as a Star",
         name: bestProfile.star,
         description: "This star reflects your unique personality and the light you bring into the world.",
-image: `images/${profileKey}-star.${profileKey === "dreamer" ? "webp" : "jpg"}`
+image: `${profileKey}-star.${profileKey === "dreamer" ? "webp" : "jpg"}`
     },
     {
         category: "You as a Weapon",
         name: bestProfile.weapon,
         description: "This iconic weapon represents your inner strengths and distinctive personality.",
-image: `images/${profileKey}-weapon.jpg`
+image: `${profileKey}-weapon.jpg`
     },
     {
         category: "You as a Flower",
@@ -148,31 +148,31 @@ image: `${profileKey}-flower.jpg`
         category: "You as a Chemical Element",
         name: bestProfile.chemicalElement,
         description: "This element represents your unique nature and the qualities that make you special.",
-image: `images/${profileKey}-element.jpg`
+image: `${profileKey}-element.jpg`
     },
     {
         category: "You as Weather",
         name: bestProfile.weather,
         description: "This weather reflects the atmosphere and feeling your personality creates.",
-image: `images/${profileKey}-weather.jpg`
+image: `${profileKey}-weather.jpg`
     },
     {
         category: "You as a Natural Element",
         name: bestProfile.naturalElement,
         description: "This element represents the deeper nature and energy of your personality.",
-image: `images/${profileKey}-nature.jpg`
+image: `${profileKey}-nature.jpg`
     },
     {
         category: "You as Music",
         name: bestProfile.music,
         description: "This music reflects the rhythm of your thoughts and emotions.",
-image: `images/${profileKey}-music.jpg`
+image: `${profileKey}-music.jpg`
     },
     {
         category: "You as a Planet",
         name: bestProfile.planet,
         description: "This planet represents your unique place in the vast universe.",
-image: `images/${profileKey}-planet.jpg`
+image: `${profileKey}-planet.jpg`
     }
 ];
 
