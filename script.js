@@ -142,7 +142,7 @@ image: `images/${profileKey}-weapon.jpg`
         category: "You as a Flower",
         name: bestProfile.flower,
         description: "This flower reflects the beauty and special qualities within you.",
-image: `images/${profileKey}-flower.jpg`
+image: `${profileKey}-flower.jpg`
     },
     {
         category: "You as a Chemical Element",
